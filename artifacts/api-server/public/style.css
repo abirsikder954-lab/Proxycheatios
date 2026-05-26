@@ -1,0 +1,152 @@
+body{
+background:#0b0000;
+font-family:Arial,sans-serif;
+margin:0;
+color:white;
+background-image:
+linear-gradient(rgba(255,0,0,.08) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,0,0,.08) 1px, transparent 1px);
+background-size:50px 50px;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+border-bottom:2px solid #550000;
+background:#120000;
+}
+
+.shield{
+width:70px;
+height:70px;
+border:2px solid red;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:20px;
+font-size:35px;
+color:red;
+}
+
+.logo{
+font-size:52px;
+font-weight:bold;
+color:red;
+}
+
+.menu{
+font-size:55px;
+color:red;
+}
+
+.main-box{
+padding:25px;
+text-align:center;
+}
+
+.main-box h1{
+font-size:80px;
+color:red;
+margin-bottom:40px;
+}
+
+.panel{
+max-width:800px;
+margin:auto;
+padding:30px;
+background:#170000;
+border-radius:25px;
+border:2px solid #550000;
+}
+
+label{
+display:block;
+text-align:left;
+font-size:24px;
+margin-top:20px;
+margin-bottom:12px;
+color:#ff5a5a;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+input{
+width:100%;
+padding:22px;
+border-radius:18px;
+background:#0d0000;
+border:2px solid #330000;
+font-size:24px;
+color:white;
+box-sizing:border-box;
+}
+
+.activate{
+margin-top:30px;
+background:red;
+color:white;
+font-size:32px;
+font-weight:bold;
+padding:24px;
+border:none;
+border-radius:20px;
+width:100%;
+}
+
+.buttons{
+padding:25px;
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.buttons button{
+padding:28px;
+font-size:28px;
+font-weight:bold;
+border:none;
+border-radius:24px;
+color:white;
+}
+
+.green{
+background:#00e95c;
+}
+
+.blue{
+background:#0f87ff;
+}
+
+.purple{
+background:#8c2fff;
+}
+
+.proxy-card{
+margin:25px;
+padding:25px;
+background:#160000;
+border:2px solid #550000;
+border-radius:25px;
+}
+
+.proxy-card h2{
+font-size:40px;
+color:#ff6b6b;
+margin-bottom:25px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+padding:20px 0;
+font-size:30px;
+border-bottom:1px solid #330000;
+}
+
+.item strong{
+background:#1e0f0f;
+padding:12px 20px;
+border-radius:12px;
+}
